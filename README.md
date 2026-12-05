@@ -51,7 +51,7 @@
 
 **Расскажите о своей книге:** [Telegram](https://t.me/Dmitry_Drimov) · [WhatsApp](https://wa.me/79052276537) · +7 905 227-65-37 · dvchern@gmail.com
 
-**Я на площадках:** [Профи.ру](https://profi.ru/profile/ChernyshevDV26/) · [Яндекс Исполнители](https://uslugi.yandex.ru/profile/DmitrijChernyshev-3484643) · [Авито](https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/literaturnyy_redaktor_korrektor_knig._s_1992_g_8506607025) · [Author.Today](https://author.today/u/chertopoloh196)
+**Я на площадках:** [Профи.ру](https://profi.ru/profile/ChernyshevDV26/) · [Яндекс Исполнители](https://uslugi.yandex.ru/profile/DmitrijChernyshev-3484643) · [Авито](https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/literaturnyy_redaktor_korrektor_knig._s_1992_g_8506607025) · [Author.Today](https://author.today/u/chertopoloh196) · [Storello](https://storello.ru/experts/dmitriy-chernyshev/)
 
 <sub>*Literary editor and proofreader since 1992. Editing, ghostwriting, translation into English, publishing on Amazon.*</sub>
 
